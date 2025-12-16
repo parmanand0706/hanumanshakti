@@ -1,0 +1,1281 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Kohinoor Devanagari'}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px Helvetica}
+    span.s2 {font: 12.0px 'Kohinoor Devanagari'}
+    span.s3 {font: 12.0px 'Apple Color Emoji'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="hi"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;</span>महावीरा<span class="s1"> </span>का<span class="s1"> </span>शक्ति<span class="s1">-</span>जागरण<span class="s1"> | </span>पूर्ण<span class="s1"> </span>महाकाव्य<span class="s1">&lt;/title&gt;</span></p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Rozha+One&amp;family=Yatra+One&amp;family=Martel:wght@300;400;600;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"&gt;&lt;/script&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg-color: #050201;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text-primary: #fce7d2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-orange: #ff5e00;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-gold: #fbbf24;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-red: #ef4444;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>html { scroll-behavior: smooth; }</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Martel', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-color: var(--bg-color);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Typography */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1, h2, h3, .heading-font { font-family: 'Rozha One', serif; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.shloka-font { font-family: 'Yatra One', serif; }</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Background Effects */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>#embers-canvas {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0; left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.fire-vignette {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0; left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%; height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.85) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Progress Bar */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.progress-container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0; left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.progress-bar {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(90deg, #ff5e00, #fbbf24);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 0%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: width 0.1s;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 10px #ff5e00;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Stanza Styling */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stanza-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(20, 10, 5, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(8px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255, 94, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.5rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.5s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stanza-card:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: rgba(255, 94, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(30, 15, 5, 0.6);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stanza-text {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(255, 255, 255, 0.85);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* SPECIAL HIGHLIGHT MODES */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.maha-mantra {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Yatra One', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-gold);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow: 0 0 25px rgba(251, 191, 36, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 1.5rem 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid rgba(251, 191, 36, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid rgba(251, 191, 36, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(90deg, transparent, rgba(251, 191, 36, 0.05), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.vajra-dialogue {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Rozha One', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 1rem 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow: 2px 2px 4px rgba(0,0,0,0.8);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.speaker-tag {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-orange);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sankalp-sutra {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-orange);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left: 4px solid var(--accent-orange);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-left: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 1.5rem auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(90deg, rgba(255, 94, 0, 0.1), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 90%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Khand Title Styling */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.khand-header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 8rem 0 4rem 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.khand-number {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Yatra One', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 6rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(255, 94, 0, 0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translate(-50%, -50%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: -1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>user-select: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Reveal Animation */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.reveal {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(40px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.reveal.active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* AI Chat UI */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ai-fab {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>right: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 50;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #ff5e00, #b91c1c);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 20px rgba(255, 94, 0, 0.6);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ai-fab:hover { transform: scale(1.1) rotate(5deg); }</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Music Control UI */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.music-fab {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 50;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255, 94, 0, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(5px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fbbf24;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 20px rgba(255, 94, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 50px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.music-fab:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 94, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(1.1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.music-fab.playing {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 94, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 30px rgba(255, 94, 0, 0.6);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: pulse-music 2s infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes pulse-music {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { box-shadow: 0 0 0 0 rgba(255, 94, 0, 0.4); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>70% { box-shadow: 0 0 0 15px rgba(255, 94, 0, 0); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { box-shadow: 0 0 0 0 rgba(255, 94, 0, 0); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.chat-window {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>bottom: 6rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>right: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 350px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 500px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(15, 5, 2, 0.95);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid #ff5e00;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 49;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(20px) scale(0.9);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 20px 60px rgba(0,0,0,0.9);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(15px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.chat-window.is-open {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(0) scale(1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: all;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.chat-messages {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-y: auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.user-msg {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(90deg, rgba(255, 94, 0, 0.2), rgba(255, 94, 0, 0.4));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-right: 2px solid #ff5e00;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px 12px 0 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 8px 0 8px auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 85%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ai-msg {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left: 2px solid #fbbf24;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px 12px 12px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 15px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 8px auto 8px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 85%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #e5e5e5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ai-msg p { margin-bottom: 0.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ai-msg p:last-child { margin-bottom: 0; }</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.loading-dots:after {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: '.';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: dots 1.5s steps(5, end) infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes dots {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0%, 20% { content: '.'; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>40% { content: '..'; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>60% { content: '...'; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>80%, 100% { content: ''; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.suggestion-chips {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>scrollbar-width: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.suggestion-chip {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 94, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255, 94, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #fbbf24;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 5px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>white-space: nowrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.suggestion-chip:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 94, 0, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-1px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.stanza-text { font-size: 1.1rem; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.maha-mantra { font-size: 1.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.vajra-dialogue { font-size: 1.3rem; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.chat-window { width: 90%; right: 5%; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p3"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Background Elements --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;canvas id="embers-canvas"&gt;&lt;/canvas&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="fire-vignette"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="progress-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="progress-bar" id="progressBar"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Audio --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;audio id="bgMusic" loop preload="auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;source src="Mahaveera -1.mp3" type="audio/mpeg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;source src="https://ia800300.us.archive.org/15/items/RamSiyaRamSiyaRamJaiJaiRam_201705/Ram%20Siya%20Ram%20Siya%20Ram%20Jai%20Jai%20Ram.mp3" type="audio/mpeg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/audio&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Hero --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header class="min-h-screen flex flex-col justify-center items-center text-center px-4 relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="reveal active max-w-4xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="inline-block border-t-2 border-b-2 border-orange-500 py-3 mb-8 px-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="text-orange-400 text-sm md:text-lg tracking-[0.4em] uppercase font-bold heading-font"&gt;<span class="s2">महाकाव्य</span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1 class="text-6xl md:text-9xl text-white mb-6 leading-tight heading-font" style="text-shadow: 0 0 40px rgba(255, 94, 0, 0.8);"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span><span class="s2">महावीरा</span> <span class="s2">का</span> &lt;br&gt;&lt;span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500"&gt;<span class="s2">शक्ति</span>-<span class="s2">जागरण</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="text-2xl md:text-3xl text-orange-200/90 mb-12 font-medium tracking-wide heading-font"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span>कवि<span class="s1">: </span>डॉ<span class="s1">. </span>परमानन्द<span class="s1"> </span>शर्मा</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#khand-1" class="group relative inline-flex items-center justify-center px-10 py-4 text-xl font-medium text-white transition-all duration-300 bg-transparent border-2 border-orange-500 rounded-full hover:bg-orange-500 hover:shadow-[0_0_30px_rgba(255,94,0,0.6)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="mr-2 heading-font"&gt;<span class="s2">गाथा</span> <span class="s2">आरम्भ</span> <span class="s2">करें</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Main Content --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;main class="max-w-3xl mx-auto px-4 pb-32 relative z-10" id="poem-content"&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">१</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section id="khand-1" class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०१</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-orange-100 heading-font relative z-10"&gt;<span class="s2">महासिन्धु</span> <span class="s2">का</span> <span class="s2">वज्र</span>-<span class="s2">मौन</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-orange-400 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">प्रलय</span> <span class="s2">की</span> <span class="s2">पूर्व</span>-<span class="s2">संध्या</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>वह<span class="s1"> </span>मौन<span class="s1"> </span>विकट<span class="s1"> </span>जो<span class="s1"> </span>पसरा<span class="s1"> </span>था<span class="s1">, </span>नहिं<span class="s1"> </span>शांति<span class="s1">-</span>सृजन<span class="s1"> </span>का<span class="s1"> </span>द्योतक<span class="s1"> </span>था<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>इतिहास<span class="s1"> </span>ठिठक<span class="s1"> </span>कर<span class="s1"> </span>खड़ा<span class="s1"> </span>हुआ<span class="s1">, </span>या<span class="s1"> </span>महाकाल<span class="s1"> </span>का<span class="s1"> </span>सूचक<span class="s1"> </span>था<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>उस<span class="s1"> </span>सागर<span class="s1">-</span>तट<span class="s1"> </span>पर<span class="s1"> </span>वीर<span class="s1"> </span>नहीं<span class="s1">, </span>बस<span class="s1"> </span>विवश<span class="s1"> </span>वेदना<span class="s1"> </span>बैठी<span class="s1"> </span>थी<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>लहरों<span class="s1"> </span>की<span class="s1"> </span>वक्र<span class="s1"> </span>लकीरों<span class="s1"> </span>में<span class="s1">, </span>विध्वंस<span class="s1">-</span>कथा<span class="s1"> </span>कुछ<span class="s1"> </span>ऐंठी<span class="s1"> </span>थी।</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal border-l-4 border-orange-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">नल</span>, <span class="s2">नील</span>, <span class="s2">सुषेण</span>, <span class="s2">द्विविद</span>, <span class="s2">मयंद</span>, <span class="s2">सब</span> <span class="s2">दिग्गज</span> <span class="s2">वीर</span> &lt;span class="text-orange-400 font-bold"&gt;<span class="s2">विषाद</span>-<span class="s2">घिरे</span>&lt;/span&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">सौ</span> <span class="s2">योजन</span> <span class="s2">का</span> <span class="s2">विस्तार</span> <span class="s2">देख</span>, <span class="s2">साहस</span> <span class="s2">सबके</span> &lt;span class="text-orange-400 font-bold"&gt;<span class="s2">टूट</span> <span class="s2">गिरे</span>&lt;/span&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;'<span class="s2">संपाती</span>'&lt;/strong&gt; <span class="s2">ने</span> <span class="s2">तो</span> <span class="s2">दिखा</span> <span class="s2">दिया</span>, <span class="s2">उस</span> <span class="s2">पार</span> '<span class="s2">अशोक</span>-<span class="s2">वाटिका</span>' <span class="s2">है</span>,&lt;br&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>पर<span class="s1"> </span>कौन<span class="s1"> </span>लांघ<span class="s1"> </span>यह<span class="s1"> </span>जलनिधि<span class="s1"> </span>जाए<span class="s1">? </span>यह<span class="s1"> </span>विकट<span class="s1"> </span>अग्नि<span class="s1">-</span>घटिका<span class="s1"> </span>है<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">युवराज</span> &lt;strong&gt;'<span class="s2">अंगद</span>'&lt;/strong&gt; <span class="s2">भी</span> <span class="s2">काँप</span> <span class="s2">उठे</span>, <span class="s2">उर</span> <span class="s2">में</span> <span class="s2">भय</span> <span class="s2">का</span> <span class="s2">एक</span> <span class="s2">डेरा</span> <span class="s2">था</span>,&lt;br&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>बिन<span class="s1"> </span>सीता<span class="s1">-</span>सुधि<span class="s1"> </span>घर<span class="s1"> </span>जाने<span class="s1"> </span>में<span class="s1">, </span>सुग्रीव<span class="s1">-</span>दंड<span class="s1"> </span>का<span class="s1"> </span>घेरा<span class="s1"> </span>था<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal !border-orange-500/50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;<span class="s2">सबने</span> <span class="s2">त्यागा</span> <span class="s2">था</span> <span class="s2">अन्न</span>-<span class="s2">जल</span>, <span class="s2">यह</span> <span class="s2">प्रण</span> <span class="s2">ले</span> <span class="s2">वहीं</span> <span class="s2">विराजे</span> <span class="s2">थे</span>,&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="sankalp-sutra"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>जब<span class="s1"> </span>तक<span class="s1"> </span>खोज<span class="s1"> </span>नहीं<span class="s1">, </span>तब<span class="s1"> </span>तक<span class="s1"> </span>भोज<span class="s1"> </span>नहीं<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text text-sm uppercase tracking-widest text-gray-400"&gt;—<span class="s2">बस</span> <span class="s2">यही</span> <span class="s2">मौन</span> <span class="s2">में</span> <span class="s2">गाजे</span> <span class="s2">थे</span>!&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>नभ<span class="s1">-</span>मंडल<span class="s1"> </span>निस्तेज<span class="s1"> </span>पड़ा<span class="s1"> </span>था<span class="s1">, </span>वसुधा<span class="s1"> </span>की<span class="s1"> </span>काया<span class="s1"> </span>डोल<span class="s1"> </span>रही<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>हर<span class="s1"> </span>श्वास<span class="s1"> </span>पवन<span class="s1"> </span>संग<span class="s1"> </span>मिल<span class="s1"> </span>करके<span class="s1">, </span>मानो<span class="s1"> </span>विष<span class="s1">-</span>प्याले<span class="s1"> </span>घोल<span class="s1"> </span>रही।</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">अंगद</span> <span class="s2">का</span> <span class="s2">वह</span> <span class="s2">प्रण</span> <span class="s2">वज्र</span>-<span class="s2">सदृश</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="maha-mantra block text-3xl"&gt;<span class="s2">अब</span> <span class="s2">शूल</span> <span class="s2">बना</span> <span class="s2">सब</span> <span class="s2">ख्यालों</span> <span class="s2">में</span>,&lt;br&gt;<span class="s2">ब्रह्मांड</span> <span class="s2">विजय</span> <span class="s2">करने</span> <span class="s2">वाले</span>,&lt;br&gt;<span class="s2">थे</span> <span class="s2">बंधे</span> <span class="s2">समय</span> <span class="s2">के</span> <span class="s2">जालों</span> <span class="s2">में</span>!&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>थे<span class="s1"> </span>झुके<span class="s1"> </span>शीश<span class="s1">, </span>मुरझाये<span class="s1"> </span>मुख<span class="s1">, </span>बल<span class="s1">-</span>पौरुष<span class="s1"> </span>सब<span class="s1"> </span>कुछ<span class="s1"> </span>म्लान<span class="s1"> </span>हुआ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>रघुवर<span class="s1"> </span>के<span class="s1"> </span>पावन<span class="s1"> </span>काज<span class="s1"> </span>हेतु<span class="s1">, </span>क्या<span class="s1"> </span>विधि<span class="s1"> </span>का<span class="s1"> </span>यही<span class="s1"> </span>विधान<span class="s1"> </span>हुआ<span class="s1">?</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>वह<span class="s1"> </span>मौन<span class="s1">, </span>मौन<span class="s1"> </span>ही<span class="s1"> </span>नहीं<span class="s1"> </span>मात्र<span class="s1">, </span>वह<span class="s1"> </span>गरज<span class="s1"> </span>रही<span class="s1"> </span>लाचारी<span class="s1"> </span>थी<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सौ<span class="s1"> </span>योजन<span class="s1"> </span>की<span class="s1"> </span>वह<span class="s1"> </span>जल<span class="s1">-</span>राशि<span class="s1">, </span>हर<span class="s1"> </span>एक<span class="s1"> </span>आस<span class="s1"> </span>पर<span class="s1"> </span>भारी<span class="s1"> </span>थी<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>नस<span class="s1">-</span>नस<span class="s1"> </span>में<span class="s1"> </span>थी<span class="s1"> </span>व्याकुलता<span class="s1">, </span>पर<span class="s1"> </span>गति<span class="s1"> </span>में<span class="s1"> </span>जड़ता<span class="s1"> </span>छाई<span class="s1"> </span>थी<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>मानो<span class="s1"> </span>जीवित<span class="s1"> </span>पाषाणों<span class="s1"> </span>पर<span class="s1">, </span>काल<span class="s1">-</span>घटा<span class="s1"> </span>घिर<span class="s1"> </span>आई<span class="s1"> </span>थी।</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>उस<span class="s1"> </span>पार<span class="s1"> </span>खड़ी<span class="s1"> </span>सीता<span class="s1">-</span>सुधि<span class="s1">, </span>इस<span class="s1"> </span>पार<span class="s1"> </span>मरण<span class="s1"> </span>का<span class="s1"> </span>पहरा<span class="s1"> </span>था<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>उस<span class="s1"> </span>सिंधु<span class="s1">-</span>गर्त<span class="s1"> </span>से<span class="s1"> </span>भी<span class="s1"> </span>भीषण<span class="s1">, </span>कपि<span class="s1">-</span>दल<span class="s1"> </span>का<span class="s1"> </span>संकट<span class="s1"> </span>गहरा<span class="s1"> </span>था<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">२</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०२</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-red-100 heading-font relative z-10"&gt;<span class="s2">वृद्ध</span> <span class="s2">सिंह</span> <span class="s2">की</span> <span class="s2">गर्जना</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-red-400 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">जामवंत</span> <span class="s2">का</span> <span class="s2">विस्फोट</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सहसा<span class="s1"> </span>तिमिर<span class="s1"> </span>का<span class="s1"> </span>वक्ष<span class="s1"> </span>फाड़<span class="s1">, </span>इक<span class="s1"> </span>वज्र<span class="s1">-</span>नाद<span class="s1"> </span>विकराल<span class="s1"> </span>हुआ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जैसे<span class="s1"> </span>सदियों<span class="s1"> </span>से<span class="s1"> </span>सुप्त<span class="s1"> </span>कोई<span class="s1">, </span>ज्वालामुखी<span class="s1"> </span>भूचाल<span class="s1"> </span>हुआ<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>चीर<span class="s1"> </span>सन्नाटे<span class="s1"> </span>को<span class="s1"> </span>भीषण<span class="s1">, </span>गूँज<span class="s1"> </span>उठी<span class="s1"> </span>हुंकार<span class="s1"> </span>वहाँ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>मानो<span class="s1"> </span>पर्वत<span class="s1">-</span>शिखर<span class="s1"> </span>तोड़कर<span class="s1">, </span>फूट<span class="s1"> </span>पड़ा<span class="s1"> </span>अंगार<span class="s1"> </span>वहाँ<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>देह<span class="s1"> </span>वृद्ध<span class="s1">, </span>पर<span class="s1"> </span>तेज<span class="s1"> </span>प्रबल<span class="s1"> </span>था<span class="s1">, </span>तप्त<span class="s1"> </span>सूर्य<span class="s1">-</span>सा<span class="s1"> </span>भाल<span class="s1"> </span>हुआ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जामवंत<span class="s1"> </span>का<span class="s1"> </span>रोम<span class="s1">-</span>रोम<span class="s1"> </span>तब<span class="s1">, </span>मानो<span class="s1"> </span>स्वयं<span class="s1"> '</span>महाकाल<span class="s1">' </span>हुआ<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>आँखों<span class="s1"> </span>में<span class="s1"> </span>अंगारे<span class="s1"> </span>दमके<span class="s1">, </span>वाणी<span class="s1"> </span>में<span class="s1"> </span>तूफ़ान<span class="s1"> </span>भरा<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>हिल<span class="s1"> </span>उठीं<span class="s1"> </span>दिशाएँ<span class="s1"> </span>दसों<span class="s1"> </span>देख<span class="s1">, </span>वह<span class="s1"> </span>रूप<span class="s1"> </span>रौद्र<span class="s1">, </span>उफान<span class="s1"> </span>भरा<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal !bg-red-900/20 !border-red-500/40"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="speaker-tag"&gt;<span class="s2">जामवंत</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>धिक्कार<span class="s1"> </span>तुम्हें<span class="s1">! </span>यह<span class="s1"> </span>कैसी<span class="s1"> </span>कायरता<span class="s1"> </span>छाई<span class="s1">?&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>राम<span class="s1">-</span>काज<span class="s1"> </span>हित<span class="s1"> </span>जन्मे<span class="s1"> </span>हो<span class="s1">, </span>या<span class="s1"> </span>मिट्टी<span class="s1"> </span>की<span class="s1"> </span>काया<span class="s1"> </span>पाई<span class="s1">?"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>मृत्यु<span class="s1"> </span>देख<span class="s1"> </span>कर<span class="s1"> </span>ठिठक<span class="s1"> </span>गए<span class="s1">? </span>कहाँ<span class="s1"> </span>लुप्त<span class="s1"> </span>हुई<span class="s1"> </span>हुंकार<span class="s1"> </span>है<span class="s1">?&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सिन्धु<span class="s1">-</span>नाद<span class="s1"> </span>सुन<span class="s1"> </span>काँप<span class="s1"> </span>उठे<span class="s1">? </span>कहाँ<span class="s1"> </span>सुप्त<span class="s1"> </span>हुई<span class="s1"> </span>ललकार<span class="s1"> </span>है<span class="s1">?</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>क्या<span class="s1"> </span>लज्जा<span class="s1"> </span>न<span class="s1"> </span>आयी<span class="s1"> </span>वीरों<span class="s1">, </span>यूँ<span class="s1"> </span>मस्तक<span class="s1"> </span>नीचे<span class="s1"> </span>धरते<span class="s1">?&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>रघुकुल<span class="s1"> </span>की<span class="s1"> </span>आन<span class="s1"> </span>टिकी<span class="s1"> </span>जिन<span class="s1"> </span>पर<span class="s1">, </span>वे<span class="s1"> </span>आज<span class="s1"> </span>मरण<span class="s1"> </span>से<span class="s1"> </span>डरते<span class="s1">?</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="sankalp-sutra text-red-400"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>यह<span class="s1"> </span>देह<span class="s1"> </span>नहीं<span class="s1">, </span>यह<span class="s1"> </span>हवन<span class="s1">-</span>कुंड<span class="s1"> </span>है<span class="s1">! </span>इसमें<span class="s1"> </span>स्वयं<span class="s1"> </span>आहुति<span class="s1"> </span>दो<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>उठो<span class="s1"> </span>शूरमाओं<span class="s1">! </span>पौरुष<span class="s1"> </span>से<span class="s1">, </span>नियति<span class="s1">-</span>लेख<span class="s1"> </span>को<span class="s1"> </span>गति<span class="s1"> </span>दो<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>यों<span class="s1"> </span>ललकार<span class="s1">, </span>मुड़े<span class="s1"> </span>ऋक्ष<span class="s1">-</span>पति<span class="s1">, </span>जहाँ<span class="s1"> </span>मौन<span class="s1"> </span>एक<span class="s1"> </span>साधक<span class="s1"> </span>था<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जो<span class="s1"> </span>अपनी<span class="s1"> </span>ही<span class="s1"> </span>शक्ति<span class="s1">-</span>सिन्धु<span class="s1"> </span>का<span class="s1">, </span>स्वयं<span class="s1"> </span>बना<span class="s1"> </span>ही<span class="s1"> </span>बाधक<span class="s1"> </span>था।</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>दृष्टि<span class="s1"> </span>जमी<span class="s1"> </span>मारुत<span class="s1">-</span>नन्दन<span class="s1"> </span>पर<span class="s1">, </span>स्वर<span class="s1"> </span>मंत्र<span class="s1">-</span>गंभीर<span class="s1"> </span>हुआ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>आह्वान<span class="s1"> </span>अब<span class="s1"> </span>चरम<span class="s1"> </span>पर<span class="s1"> </span>था<span class="s1">, </span>जो<span class="s1"> </span>लक्ष्य<span class="s1">-</span>भेदी<span class="s1"> </span>तीर<span class="s1"> </span>हुआ<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal border border-orange-500/50 bg-black/60 shadow-[0_0_30px_rgba(255,94,0,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="speaker-tag"&gt;<span class="s2">जामवंत</span> <span class="s2">का</span> <span class="s2">आह्वान</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-orange-100"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>हे<span class="s1"> </span>पवन<span class="s1">-</span>पुत्र<span class="s1">! </span>हे<span class="s1"> </span>महाबली<span class="s1">! </span>तुम<span class="s1"> </span>मौन<span class="s1"> </span>साधे<span class="s1"> </span>क्यों<span class="s1"> </span>खड़े<span class="s1">?&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>किस<span class="s1"> </span>संशय<span class="s1"> </span>के<span class="s1"> </span>भार<span class="s1"> </span>से<span class="s1">, </span>यूँ<span class="s1"> </span>वीर<span class="s1"> </span>तुम<span class="s1"> </span>विवश<span class="s1"> </span>पड़े<span class="s1">?&lt;br&gt;&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>क्या<span class="s1"> </span>भूल<span class="s1"> </span>बैठे<span class="s1"> </span>शक्ति<span class="s1"> </span>अपनी<span class="s1">? </span>क्या<span class="s1"> </span>विस्मृति<span class="s1"> </span>का<span class="s1"> </span>घेरा<span class="s1"> </span>है<span class="s1">?&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जिसके<span class="s1"> </span>हृदय<span class="s1"> </span>में<span class="s1"> </span>राम<span class="s1"> </span>बसते<span class="s1">, </span>वहां<span class="s1"> </span>कैसा<span class="s1"> </span>यह<span class="s1"> </span>अंधेरा<span class="s1"> </span>है<span class="s1">?"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-orange-300"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>तुम<span class="s1"> </span>राम<span class="s1">-</span>काज<span class="s1"> </span>के<span class="s1"> </span>हेतु<span class="s1"> </span>ही<span class="s1">, </span>इस<span class="s1"> </span>धरा<span class="s1">-</span>धाम<span class="s1"> </span>पर<span class="s1"> </span>आए<span class="s1"> </span>हो<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>फिर<span class="s1"> </span>आज<span class="s1"> </span>क्यों<span class="s1"> </span>इस<span class="s1"> </span>सिन्धु<span class="s1">-</span>तट<span class="s1"> </span>पर<span class="s1">, </span>दीन<span class="s1"> </span>बन<span class="s1"> </span>मुरझाए<span class="s1"> </span>हो<span class="s1">?&lt;br&gt;&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जागो<span class="s1">! </span>कि<span class="s1"> </span>तुमको<span class="s1"> '</span>शाप<span class="s1">' </span>का<span class="s1">, </span>वह<span class="s1"> </span>प्रसंग<span class="s1"> </span>याद<span class="s1"> </span>दिलाता<span class="s1"> </span>हूँ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>विस्मृति<span class="s1"> </span>की<span class="s1"> </span>जो<span class="s1"> </span>धूल<span class="s1"> </span>जमी<span class="s1"> </span>है<span class="s1">, </span>उसको<span class="s1"> </span>आज<span class="s1"> </span>हटाता<span class="s1"> </span>हूँ<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">३</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०३</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-yellow-100 heading-font relative z-10"&gt;<span class="s2">विस्मृति</span> <span class="s2">का</span> <span class="s2">शाप</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-yellow-400 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">अतीत</span> <span class="s2">की</span> <span class="s2">परछाईं</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वह</span> <span class="s2">बालपन</span> <span class="s2">का</span> <span class="s2">वेग</span> <span class="s2">प्रबल</span>, <span class="s2">जब</span> <span class="s2">चंचलता</span> <span class="s2">का</span> &lt;span class="text-yellow-400"&gt;<span class="s2">राज</span>&lt;/span&gt; <span class="s2">था</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">उस</span> '<span class="s2">केसरी</span>-<span class="s2">किशोर</span>' <span class="s2">के</span> <span class="s2">डर</span> <span class="s2">से</span>, <span class="s2">वन</span>-<span class="s2">उपवन</span> &lt;span class="text-yellow-400"&gt;<span class="s2">नाराज़</span>&lt;/span&gt; <span class="s2">था</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">ऋषि</span>-<span class="s2">मुनियों</span> <span class="s2">के</span> <span class="s2">यज्ञ</span>-<span class="s2">पात्र</span>, <span class="s2">वे</span> <span class="s2">कौतुक</span>-<span class="s2">वश</span> <span class="s2">कर</span> &lt;span class="text-yellow-400"&gt;<span class="s2">फोड़ते</span>&lt;/span&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">खींच</span> <span class="s2">जटाएं</span>, <span class="s2">तापसों</span> <span class="s2">की</span> <span class="s2">ध्यान</span>-<span class="s2">निद्रा</span> &lt;span class="text-yellow-400"&gt;<span class="s2">तोड़ते</span>&lt;/span&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>कभी<span class="s1"> </span>उखाड़ते<span class="s1"> '</span>महा<span class="s1">-</span>वृक्ष<span class="s1">', </span>कभी<span class="s1"> </span>बिखराते<span class="s1"> '</span>यज्ञ<span class="s1">-</span>जल<span class="s1">',&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>कंपित<span class="s1"> </span>था<span class="s1"> </span>उस<span class="s1"> </span>बाल<span class="s1">-</span>वेग<span class="s1"> </span>से<span class="s1">, </span>ऋषियों<span class="s1"> </span>का<span class="s1"> </span>संचित<span class="s1"> '</span>तपोबल<span class="s1">'!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सौ<span class="s1"> </span>अपराध<span class="s1"> </span>क्षमा<span class="s1"> </span>कर<span class="s1"> </span>हारे<span class="s1">, </span>जब<span class="s1"> </span>सीमा<span class="s1"> </span>सब<span class="s1"> '</span>लांघ<span class="s1">' </span>गए<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>क्रोध<span class="s1">-</span>विवश<span class="s1"> </span>हो<span class="s1"> </span>शांत<span class="s1">-</span>चित्त<span class="s1"> </span>भी<span class="s1">, '</span>शाप<span class="s1">-</span>दंड<span class="s1">' </span>को<span class="s1"> '</span>मांग<span class="s1">' </span>गए<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal !bg-yellow-900/10 !border-yellow-500/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="speaker-tag"&gt;<span class="s2">ऋषि</span> <span class="s2">का</span> <span class="s2">श्राप</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-yellow-100"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>दण्ड<span class="s1"> </span>मिलेगा<span class="s1"> </span>तुझको<span class="s1">, </span>निज<span class="s1"> </span>शक्ति<span class="s1">-</span>ज्ञान<span class="s1"> </span>सब<span class="s1"> </span>खोकर<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जिस<span class="s1"> </span>बल<span class="s1"> </span>का<span class="s1"> </span>अभिमान<span class="s1"> </span>तुम्हें<span class="s1"> </span>है<span class="s1">, </span>वह<span class="s1"> </span>विस्मृति<span class="s1"> </span>में<span class="s1"> </span>सो<span class="s1"> </span>जाए<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सागर<span class="s1">-</span>सा<span class="s1"> </span>यह<span class="s1"> </span>पौरुष<span class="s1"> </span>तेरा<span class="s1">, </span>लघु<span class="s1">-</span>सरिता<span class="s1"> </span>में<span class="s1"> </span>खो<span class="s1"> </span>जाए<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-gray-300 text-lg"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>पर<span class="s1"> </span>राम<span class="s1">-</span>काज<span class="s1"> </span>के<span class="s1"> </span>अवसर<span class="s1"> </span>पर<span class="s1">, </span>यह<span class="s1"> </span>बंधन<span class="s1"> </span>स्वतः<span class="s1"> </span>खुल<span class="s1"> </span>जाएगा<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>तब<span class="s1"> </span>यह<span class="s1"> </span>सोया<span class="s1"> </span>सिंह<span class="s1"> </span>पुनः<span class="s1">, </span>विकराल<span class="s1"> </span>रूप<span class="s1"> </span>दिखलाएगा<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वह</span> <span class="s2">शाप</span> <span class="s2">बना</span> <span class="s2">था</span> '<span class="s2">तम</span>-<span class="s2">आवरण</span>', <span class="s2">जो</span> <span class="s2">स्मृति</span>-<span class="s2">पटल</span> <span class="s2">पर</span> &lt;strong&gt;<span class="s2">छाया</span> <span class="s2">था</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">निज</span> '<span class="s2">अतुल</span>-<span class="s2">तेज</span>' <span class="s2">विसरा</span> <span class="s2">बैठा</span>, <span class="s2">जो</span> '<span class="s2">वज्र</span>-<span class="s2">देह</span>' &lt;strong&gt;<span class="s2">महाकाया</span> <span class="s2">था</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">४</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०४</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-blue-100 heading-font relative z-10"&gt;<span class="s2">महा</span>-<span class="s2">स्मरण</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-blue-400 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">बाल</span>-<span class="s2">रवि</span> <span class="s2">का</span> <span class="s2">ग्रास</span> <span class="s2">और</span> <span class="s2">दिव्य</span> <span class="s2">वरदान</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>विस्मृत<span class="s1"> </span>क्यों<span class="s1"> </span>वह<span class="s1"> </span>बाल<span class="s1">-</span>पराक्रम<span class="s1">? </span>नभ<span class="s1">-</span>मंडल<span class="s1"> </span>जब<span class="s1"> </span>डोला<span class="s1"> </span>था<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>रवि<span class="s1"> </span>को<span class="s1"> </span>फल<span class="s1"> </span>समझ<span class="s1">, </span>क्षुधा<span class="s1">-</span>वश<span class="s1"> </span>तूने<span class="s1">, </span>अपना<span class="s1"> </span>मुख<span class="s1"> </span>जब<span class="s1"> </span>खोला<span class="s1"> </span>था<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>वह<span class="s1"> </span>सूर्य<span class="s1"> </span>नहीं<span class="s1">, </span>वह<span class="s1"> </span>पिंड<span class="s1"> </span>आग<span class="s1"> </span>का<span class="s1">, </span>ब्रह्मांडों<span class="s1"> </span>का<span class="s1"> </span>स्वामी<span class="s1"> </span>था<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>पर<span class="s1"> </span>तेरे<span class="s1"> </span>बाल<span class="s1">-</span>हठ<span class="s1"> </span>के<span class="s1"> </span>आगे<span class="s1">, </span>वह<span class="s1"> </span>महा<span class="s1">-</span>तेज<span class="s1"> </span>भी<span class="s1"> </span>पानी<span class="s1"> </span>था<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जब<span class="s1"> </span>निगल<span class="s1"> </span>लिया<span class="s1"> </span>वह<span class="s1"> </span>सूर्य<span class="s1">-</span>बिंब<span class="s1">, </span>जग<span class="s1"> </span>तिमिर<span class="s1">-</span>ग्रस्त<span class="s1"> </span>लाचार<span class="s1"> </span>हुआ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>देवों<span class="s1"> </span>के<span class="s1"> </span>सिंहासन<span class="s1"> </span>डोले<span class="s1">, </span>हाहाकार<span class="s1"> </span>अपार<span class="s1"> </span>हुआ<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>तब<span class="s1"> </span>वज्र<span class="s1"> </span>उठा<span class="s1"> </span>सुरपति<span class="s1"> </span>ने<span class="s1">, </span>प्रहार<span class="s1"> </span>हनु<span class="s1"> </span>पर<span class="s1"> </span>घोर<span class="s1"> </span>किया<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>तुम<span class="s1"> </span>गिरे<span class="s1"> </span>भूमि<span class="s1"> </span>पर<span class="s1"> </span>मूच्छित<span class="s1">, </span>तब<span class="s1"> </span>पवन<span class="s1">-</span>देव<span class="s1"> </span>ने<span class="s1"> </span>कोप<span class="s1"> </span>किया<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>श्वास<span class="s1"> </span>रुकी<span class="s1">, </span>ब्रह्मांड<span class="s1"> </span>काँप<span class="s1"> </span>उठा<span class="s1">, </span>देव<span class="s1"> </span>शरण<span class="s1"> </span>में<span class="s1"> </span>आए<span class="s1"> </span>थे<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>देख<span class="s1"> </span>बाल<span class="s1">-</span>हठ<span class="s1">, </span>स्वयं<span class="s1"> '</span>पितामह<span class="s1">', </span>जीवन<span class="s1"> </span>देने<span class="s1"> </span>धाए<span class="s1"> </span>थे<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>झुक<span class="s1">-</span>झुक<span class="s1"> </span>कर<span class="s1"> </span>सब<span class="s1"> </span>देवताओं<span class="s1"> </span>ने<span class="s1">, </span>निज<span class="s1">-</span>निज<span class="s1"> </span>शक्ति<span class="s1"> </span>प्रदान<span class="s1"> </span>की<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>दिक्पालों<span class="s1"> </span>ने<span class="s1"> </span>अस्त्र<span class="s1"> </span>सौंपकर<span class="s1">, </span>रचना<span class="s1"> </span>अमिट<span class="s1"> </span>विधान<span class="s1"> </span>की<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal bg-blue-900/20 border-blue-500/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid md:grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="stanza-text text-left"&gt;&lt;strong&gt;<span class="s2">सुरपति</span>:&lt;/strong&gt; '<span class="s2">वज्र</span>' <span class="s2">न</span> <span class="s2">भेदे</span>, <span class="s2">देह</span> <span class="s2">बने</span> <span class="s2">यह</span> '<span class="s2">वज्र</span>-<span class="s2">समान</span>'&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="stanza-text text-left"&gt;&lt;strong&gt;<span class="s2">यम</span>:&lt;/strong&gt; '<span class="s2">अकाल</span>-<span class="s2">मृत्यु</span>' <span class="s2">का</span>, <span class="s2">मिट</span> <span class="s2">गया</span> <span class="s2">सब</span> '<span class="s2">विधान</span>'&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="stanza-text text-left"&gt;&lt;strong&gt;<span class="s2">वरुण</span>:&lt;/strong&gt; '<span class="s2">जल</span>-<span class="s2">पाश</span>' <span class="s2">हो</span> <span class="s2">व्यर्थ</span>, <span class="s2">न</span> <span class="s2">जल</span> <span class="s2">का</span> <span class="s2">वेग</span> <span class="s2">रोक</span> <span class="s2">पाएगा</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="stanza-text text-left"&gt;&lt;strong&gt;<span class="s2">अग्नि</span>:&lt;/strong&gt; '<span class="s2">पावक</span>' <span class="s2">भी</span>, <span class="s2">अंग</span> <span class="s2">न</span> <span class="s2">इसका</span> <span class="s2">जलाएगा</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">कुबेर</span> <span class="s2">ने</span> <span class="s2">दी</span> &lt;strong&gt;'<span class="s2">रण</span>-<span class="s2">धीरता</span>'&lt;/strong&gt;, <span class="s2">यक्षों</span> <span class="s2">ने</span> <span class="s2">दी</span> <span class="s2">थी</span> &lt;strong&gt;'<span class="s2">निधियां</span>'&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">ब्रह्मा</span> <span class="s2">ने</span> <span class="s2">मस्तक</span> <span class="s2">पर</span> &lt;strong&gt;'<span class="s2">कर</span>' <span class="s2">धर</span>&lt;/strong&gt;, <span class="s2">सौंप</span> <span class="s2">दीं</span> <span class="s2">सारी</span> &lt;strong&gt;'<span class="s2">सिद्धियां</span>'&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-blue-200"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>अणिमा<span class="s1">, </span>गरिमा<span class="s1">, </span>लघिमा<span class="s1">, </span>सब<span class="s1"> </span>तेरे<span class="s1"> </span>दास<span class="s1"> </span>कहाएंगे<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>ब्रह्मास्त्र<span class="s1"> </span>समेत<span class="s1"> </span>जगत<span class="s1"> </span>के<span class="s1"> </span>सब<span class="s1">, </span>आयुध<span class="s1"> </span>कुंठित<span class="s1"> </span>हो<span class="s1"> </span>जाएंगे<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="maha-mantra text-xl"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>तू<span class="s1"> '</span>इच्छा<span class="s1">-</span>रूप<span class="s1">', </span>तू<span class="s1"> '</span>चिर<span class="s1">-</span>जीवी<span class="s1">', </span>तू<span class="s1"> </span>माया<span class="s1"> </span>का<span class="s1"> </span>स्वामी<span class="s1"> </span>है<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>तू<span class="s1"> </span>ज्ञान<span class="s1">-</span>निधान<span class="s1">, </span>तू<span class="s1"> </span>गुण<span class="s1">-</span>सागर<span class="s1">, </span>तू<span class="s1"> </span>त्रिभुवन<span class="s1">-</span>अग्रगामी<span class="s1"> </span>है<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वे</span> <span class="s2">दिव्य</span> <span class="s2">वरदान</span>, <span class="s2">वह</span> <span class="s2">शक्ति</span>-<span class="s2">पुंज</span>, <span class="s2">बस</span> <span class="s2">आज</span> <span class="s2">हेतु</span> <span class="s2">ही</span> &lt;strong&gt;<span class="s2">साधे</span> <span class="s2">थे</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">रघुवर</span> <span class="s2">का</span> <span class="s2">काज</span> <span class="s2">सँवारने</span> <span class="s2">को</span>, <span class="s2">विधि</span> <span class="s2">ने</span> <span class="s2">ये</span> <span class="s2">योग</span> &lt;strong&gt;<span class="s2">बाँधे</span> <span class="s2">थे</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- FIX: removed invalid !border-gold --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal !border-yellow-400/60 shadow-[0_0_20px_rgba(251,191,36,0.2)]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text font-bold text-yellow-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"<span class="s2">वरदानों</span> <span class="s2">को</span> <span class="s2">अब</span> <span class="s2">सिद्ध</span> <span class="s2">करो</span>, <span class="s2">यह</span> <span class="s2">समय</span> &lt;strong&gt;'<span class="s2">परीक्षा</span>'&lt;/strong&gt; <span class="s2">लाया</span> <span class="s2">है</span>!&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">अष्ट</span>-<span class="s2">सिद्धि</span> <span class="s2">के</span> <span class="s2">बल</span> <span class="s2">से</span>, <span class="s2">सिन्धु</span>-<span class="s2">लंघन</span> <span class="s2">का</span> <span class="s2">अवसर</span> &lt;strong&gt;<span class="s2">आया</span> <span class="s2">है</span>&lt;/strong&gt;!"</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="maha-mantra"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>उठ<span class="s1">! </span>देख<span class="s1"> </span>हथेली<span class="s1"> </span>पर<span class="s1"> </span>अपनी<span class="s1">,&lt;br&gt;</span>यह<span class="s1"> </span>क्या<span class="s1"> </span>तूने<span class="s1"> </span>सजाया<span class="s1"> </span>है<span class="s1">?&lt;br&gt;</span>मुद्रिका<span class="s1"> </span>नहीं<span class="s1"> </span>यह<span class="s1"> </span>कंचन<span class="s1"> </span>की<span class="s1">,&lt;br&gt;</span>इसमें<span class="s1"> </span>राम<span class="s1">-</span>तेज<span class="s1"> </span>ही<span class="s1"> </span>समाया<span class="s1"> </span>है<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="sankalp-sutra text-white"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>कर<span class="s1"> </span>स्पर्श<span class="s1">, </span>जगा<span class="s1"> </span>ले<span class="s1"> </span>पौरुष<span class="s1">, </span>जो<span class="s1"> </span>स्वयं<span class="s1"> </span>प्रलयंकारी<span class="s1"> </span>है<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>उठ<span class="s1"> </span>मार<span class="s1"> </span>छलाँग<span class="s1">, </span>गगन<span class="s1"> </span>माप<span class="s1"> </span>ले<span class="s1">! </span>अब<span class="s1"> </span>तेरी<span class="s1"> </span>ही<span class="s1"> </span>बारी<span class="s1"> </span>है<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">५</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०५</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-gray-200 heading-font relative z-10"&gt;<span class="s2">पश्चाताप</span> <span class="s2">की</span> <span class="s2">अग्नि</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-gray-400 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">ग्लानि</span> <span class="s2">और</span> <span class="s2">रूपांतरण</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">सुनी</span> <span class="s2">जब</span> <span class="s2">ऋक्ष</span>-<span class="s2">राज</span> <span class="s2">की</span> <span class="s2">वाणी</span>, <span class="s2">स्मृति</span> <span class="s2">का</span> '<span class="s2">पट</span>' &lt;strong&gt;<span class="s2">खुल</span> <span class="s2">गया</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वज्र</span>-<span class="s2">सा</span> <span class="s2">हृदय</span> <span class="s2">कपि</span> <span class="s2">का</span>, <span class="s2">तप्त</span> <span class="s2">आंसुओं</span> <span class="s2">में</span> &lt;strong&gt;<span class="s2">घुल</span> <span class="s2">गया</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">हृदय</span> <span class="s2">में</span> <span class="s2">शूल</span>-<span class="s2">सा</span> <span class="s2">गड़ा</span>, <span class="s2">कि</span> <span class="s2">कैसी</span> '<span class="s2">घोर</span>' &lt;strong&gt;<span class="s2">विस्मृति</span> <span class="s2">छाई</span> <span class="s2">थी</span>&lt;/strong&gt;?&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">मेरे</span> <span class="s2">रहते</span> <span class="s2">मेरे</span> <span class="s2">प्रभु</span> <span class="s2">ने</span>, '<span class="s2">पीड़ा</span>' <span class="s2">कितनी</span> &lt;strong&gt;<span class="s2">उठाई</span> <span class="s2">थी</span>&lt;/strong&gt;?</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal bg-gray-800/40"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-gray-300"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>धिक्कार<span class="s1">! </span>धिक्कार<span class="s1"> </span>इस<span class="s1"> </span>बल<span class="s1"> </span>को<span class="s1">! </span>जो<span class="s1"> </span>स्वामी<span class="s1"> </span>के<span class="s1"> </span>काम<span class="s1"> </span>न<span class="s1"> </span>आया<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>व्यर्थ<span class="s1"> </span>जिया<span class="s1"> </span>मैं<span class="s1"> </span>अब<span class="s1"> </span>तक<span class="s1"> </span>जग<span class="s1"> </span>में<span class="s1">, </span>व्यर्थ<span class="s1"> </span>है<span class="s1"> </span>यह<span class="s1"> </span>महा<span class="s1">-</span>काया<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-gray-300 mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>जगदाधार<span class="s1"> </span>के<span class="s1"> </span>नयनों<span class="s1"> </span>में<span class="s1">, </span>जब<span class="s1"> </span>बहता<span class="s1"> '</span>शोक<span class="s1">-</span>अंगार<span class="s1">' </span>था<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>मैं<span class="s1"> '</span>सुप्त<span class="s1">' </span>पड़ा<span class="s1"> </span>था<span class="s1"> </span>यहाँ<span class="s1">, </span>और<span class="s1"> </span>यह<span class="s1"> </span>सेवक<span class="s1"> '</span>लाचार<span class="s1">' </span>था<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>रघुवर<span class="s1"> </span>ने<span class="s1"> </span>वन<span class="s1">-</span>वन<span class="s1"> </span>फिरकर<span class="s1">, </span>कंटक<span class="s1">-</span>पथ<span class="s1"> </span>को<span class="s1"> '</span>चूमा<span class="s1">' </span>था<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>मैं<span class="s1"> </span>शक्ति<span class="s1">-</span>सिन्धु<span class="s1"> </span>होकर<span class="s1"> </span>भी<span class="s1">, </span>मद<span class="s1">-</span>विस्मृति<span class="s1"> </span>में<span class="s1"> '</span>झूमा<span class="s1">' </span>था<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>प्रभु<span class="s1"> </span>का<span class="s1"> </span>हर<span class="s1"> </span>एक<span class="s1"> </span>आंसू<span class="s1">, </span>अब<span class="s1"> </span>वज्र<span class="s1"> </span>बना<span class="s1"> '</span>झकझोरता<span class="s1">'!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>मेरा<span class="s1"> </span>अपना<span class="s1"> </span>ही<span class="s1"> </span>पौरुष<span class="s1">, </span>अब<span class="s1"> </span>मुझसे<span class="s1"> </span>मुखड़ा<span class="s1"> '</span>मोड़ता<span class="s1">'!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">फूट</span> <span class="s2">पड़ा</span> <span class="s2">वह</span> <span class="s2">मौन</span> <span class="s2">सिन्धु</span>, <span class="s2">ग्लानि</span> <span class="s2">का</span> <span class="s2">ज्वार</span> &lt;strong&gt;<span class="s2">अपार</span> <span class="s2">हुआ</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">रोम</span>-<span class="s2">रोम</span> <span class="s2">में</span> <span class="s2">पश्चाताप</span>, <span class="s2">हृदय</span> <span class="s2">पर</span> <span class="s2">गुरुतर</span> &lt;strong&gt;<span class="s2">भार</span> <span class="s2">हुआ</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="sankalp-sutra text-white"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>क्षमा<span class="s1"> </span>नाथ<span class="s1">! </span>इस<span class="s1"> '</span>सेवक<span class="s1">' </span>का<span class="s1">, </span>यह<span class="s1"> </span>कैसा<span class="s1"> '</span>घोर<span class="s1">-</span>उपहास<span class="s1">' </span>है<span class="s1">?&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>कि<span class="s1"> </span>स्वामी<span class="s1"> </span>कष्ट<span class="s1"> </span>सहें<span class="s1"> </span>वन<span class="s1"> </span>में<span class="s1">, </span>और<span class="s1"> </span>जीवित<span class="s1"> </span>यह<span class="s1"> '</span>दास<span class="s1">' </span>है<span class="s1">?"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वह</span> <span class="s2">अश्रु</span> <span class="s2">नहीं</span> <span class="s2">थे</span> <span class="s2">नयनों</span> <span class="s2">में</span>, <span class="s2">वह</span> <span class="s2">तो</span> <span class="s2">पिघला</span> &lt;strong&gt;<span class="s2">पाषाण</span>&lt;/strong&gt; <span class="s2">था</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">उसी</span> '<span class="s2">ग्लानि</span>' <span class="s2">की</span> <span class="s2">भट्टी</span> <span class="s2">से</span>, <span class="s2">जन्मा</span> <span class="s2">नया</span> &lt;strong&gt;<span class="s2">तूफ़ान</span>&lt;/strong&gt; <span class="s2">था</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">पोंछ</span> <span class="s2">कर</span> <span class="s2">नेत्र</span>, <span class="s2">उठा</span> <span class="s2">जब</span> <span class="s2">मस्तक</span>, <span class="s2">नभ</span> <span class="s2">हुआ</span> <span class="s2">रक्त</span>-<span class="s2">सा</span> &lt;strong&gt;<span class="s2">लाल</span>&lt;/strong&gt; <span class="s2">था</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वह</span> <span class="s2">पश्चाताप</span> <span class="s2">की</span> <span class="s2">अग्नि</span> <span class="s2">नहीं</span>, <span class="s2">वह</span> <span class="s2">जाग्रत</span> &lt;strong&gt;<span class="s2">महाकाल</span>&lt;/strong&gt; <span class="s2">था</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">६</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०६</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-orange-200 heading-font relative z-10"&gt;<span class="s2">रुद्र</span>-<span class="s2">जागृति</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-orange-400 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">भक्ति</span> <span class="s2">बनी</span> <span class="s2">महा</span>-<span class="s2">ज्वाला</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>उस<span class="s1"> '</span>महाकाल<span class="s1">' </span>की<span class="s1"> </span>हुंकार<span class="s1"> </span>से<span class="s1">, </span>मौन<span class="s1">-</span>पाश<span class="s1"> </span>अब<span class="s1"> </span>टूट<span class="s1"> </span>गया<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>वानर<span class="s1">-</span>दल<span class="s1"> </span>के<span class="s1"> </span>हृदय<span class="s1">-</span>सिन्धु<span class="s1"> </span>में<span class="s1">, </span>ज्वार<span class="s1"> </span>शौर्य<span class="s1"> </span>का<span class="s1"> </span>फूट<span class="s1"> </span>गया<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सहसा<span class="s1"> </span>थमा<span class="s1"> </span>शोर<span class="s1"> </span>सागर<span class="s1"> </span>का<span class="s1">, </span>संशय<span class="s1">-</span>स्वर<span class="s1"> </span>सब<span class="s1"> </span>क्षीण<span class="s1"> </span>हुए<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सबके<span class="s1"> </span>मुख<span class="s1"> </span>पर<span class="s1"> '</span>राम<span class="s1">', </span>किन्तु<span class="s1"> </span>कपि<span class="s1">, </span>अंतर<span class="s1">-</span>मन<span class="s1"> </span>में<span class="s1"> </span>लीन<span class="s1"> </span>हुए<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>उर<span class="s1"> </span>में<span class="s1"> </span>दबा<span class="s1"> </span>वह<span class="s1"> '</span>राम<span class="s1">-</span>नाम<span class="s1">' </span>अब<span class="s1">, </span>भीषण<span class="s1"> </span>दावानल<span class="s1"> </span>बना<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>रोम<span class="s1">-</span>रोम<span class="s1"> </span>में<span class="s1"> </span>राम<span class="s1"> </span>जगे<span class="s1">, </span>और<span class="s1"> </span>रक्त<span class="s1"> </span>स्वयं<span class="s1"> </span>ही<span class="s1"> </span>अनल<span class="s1"> </span>बना<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>नयन<span class="s1"> </span>खुले<span class="s1"> </span>मारुत<span class="s1">-</span>नन्दन<span class="s1"> </span>के<span class="s1">, </span>फूटा<span class="s1"> </span>जैसे<span class="s1"> </span>तेज<span class="s1"> </span>प्रबल<span class="s1">!&lt;br&gt;</span></p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जल</span> <span class="s2">की</span> <span class="s2">जगह</span> <span class="s2">नयन</span>-<span class="s2">कोरों</span> <span class="s2">में</span>, <span class="s2">दहक</span> <span class="s2">रहा</span> <span class="s2">था</span> &lt;span class="text-red-500 font-bold"&gt;<span class="s2">अनल</span>-<span class="s2">प्रबल</span>&lt;/span&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>देह<span class="s1"> </span>काँपी<span class="s1">, </span>धरा<span class="s1"> </span>डोल<span class="s1"> </span>गई<span class="s1">, </span>मेरु<span class="s1">-</span>दंड<span class="s1"> </span>सा<span class="s1"> </span>तन<span class="s1"> </span>गया<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सिमट<span class="s1"> </span>गईं<span class="s1"> </span>सब<span class="s1"> </span>सिद्धियां<span class="s1">, </span>वह<span class="s1"> </span>देह<span class="s1"> </span>वज्र<span class="s1">-</span>सा<span class="s1"> </span>बन<span class="s1"> </span>गया<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>एक<span class="s1">-</span>एक<span class="s1"> </span>रोम<span class="s1"> </span>खड़ा<span class="s1"> </span>हुआ<span class="s1">, </span>ज्यों<span class="s1"> </span>तीखे<span class="s1"> </span>भालों<span class="s1"> </span>का<span class="s1"> </span>जाल<span class="s1"> </span>था<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>'</span>राम<span class="s1">-</span>राम<span class="s1">' </span>का<span class="s1"> </span>नाद<span class="s1"> </span>नहीं<span class="s1"> </span>वह<span class="s1">, </span>महाशक्ति<span class="s1"> </span>का<span class="s1"> </span>ताप<span class="s1"> </span>था<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>काल<span class="s1">-</span>त्रिकाल<span class="s1"> </span>भी<span class="s1"> </span>झुककर<span class="s1">, </span>जिसका<span class="s1"> </span>करता<span class="s1"> </span>अब<span class="s1"> </span>जाप<span class="s1"> </span>था<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal border-l-4 border-orange-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="maha-mantra text-2xl"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>'</span>जय<span class="s1"> </span>श्री<span class="s1"> </span>राम<span class="s1">' </span>का<span class="s1"> </span>ज्यों<span class="s1">-</span>ज्यों<span class="s1"> </span>मुख<span class="s1"> </span>से<span class="s1">,&lt;br&gt;</span>वज्र<span class="s1">-</span>घोष<span class="s1"> </span>विकराल<span class="s1"> </span>हुआ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>त्यों<span class="s1">-</span>त्यों<span class="s1"> </span>उस<span class="s1"> '</span>बजरंग<span class="s1">-</span>बली<span class="s1">' </span>का<span class="s1">,&lt;br&gt;</span>देह<span class="s1">-</span>वितान<span class="s1"> </span>विशाल<span class="s1"> </span>हुआ<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text font-bold"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">सिमट</span> <span class="s2">गया</span> <span class="s2">आकाश</span>, <span class="s2">धरा</span> <span class="s2">की</span> <span class="s2">काया</span> <span class="s2">सारी</span> &lt;strong&gt;<span class="s2">क्षीण</span>&lt;/strong&gt; <span class="s2">हुई</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">उस</span> <span class="s2">विराट</span> <span class="s2">के</span> <span class="s2">आगे</span>, <span class="s2">मेरु</span> <span class="s2">की</span> &lt;strong&gt;<span class="s2">तुंगता</span>&lt;/strong&gt; <span class="s2">भी</span> &lt;strong&gt;<span class="s2">लीन</span>&lt;/strong&gt; <span class="s2">हुई</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">७</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०७</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-red-500 heading-font relative z-10 glow-text"&gt;<span class="s2">महा</span>-<span class="s2">अवतार</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-red-300 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">रुद्र</span> <span class="s2">का</span> <span class="s2">तांडव</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>हनुमान<span class="s1"> </span>उठे<span class="s1">? </span>नहीं<span class="s1">! </span>वह<span class="s1"> </span>तो<span class="s1">, </span>साक्षात<span class="s1"> '</span>रुद्र<span class="s1">' </span>का<span class="s1"> </span>नर्तन<span class="s1"> </span>था<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>युग<span class="s1">-</span>युग<span class="s1"> </span>का<span class="s1"> </span>मौन<span class="s1"> </span>विदीर्ण<span class="s1"> </span>हुआ<span class="s1">, </span>वह<span class="s1"> '</span>महाकाल<span class="s1">' </span>का<span class="s1"> </span>गर्जन<span class="s1"> </span>था<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>ली<span class="s1"> </span>अंगड़ाई<span class="s1"> </span>जब<span class="s1"> </span>केसरी<span class="s1"> </span>ने<span class="s1">, </span>नभ<span class="s1">-</span>मंडल<span class="s1"> </span>लघु<span class="s1">-</span>परिमाण<span class="s1"> </span>हुआ<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>रवि<span class="s1">-</span>सोम<span class="s1">-</span>सितारे<span class="s1"> </span>म्लान<span class="s1"> </span>पड़े<span class="s1">, </span>खंडित<span class="s1"> </span>सबका<span class="s1"> </span>अभिमान<span class="s1"> </span>हुआ<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>दसों<span class="s1"> </span>दिशाएँ<span class="s1"> </span>विकल<span class="s1"> </span>हुईं<span class="s1">, </span>दिग्गज<span class="s1"> </span>सारे<span class="s1"> </span>भय<span class="s1">-</span>ग्रस्त<span class="s1"> </span>हुए<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>लख<span class="s1"> </span>विराट<span class="s1"> </span>आकार<span class="s1">, </span>देव<span class="s1">-</span>दानव<span class="s1"> </span>के<span class="s1"> </span>साहस<span class="s1"> </span>अस्त<span class="s1"> </span>हुए<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>धरा<span class="s1"> </span>चरण<span class="s1"> </span>जब<span class="s1"> </span>शिखर<span class="s1">-</span>शीश<span class="s1">, </span>गिरि<span class="s1"> '</span>महेन्द्र<span class="s1">' </span>का<span class="s1"> </span>उर<span class="s1"> </span>दरक<span class="s1"> </span>गया<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>पाताल<span class="s1">-</span>लोक<span class="s1"> </span>तक<span class="s1"> </span>काँप<span class="s1"> </span>उठा<span class="s1">, </span>सागर<span class="s1">-</span>तल<span class="s1"> </span>भी<span class="s1"> </span>सरक<span class="s1"> </span>गया<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जो</span> <span class="s2">पर्वत</span> <span class="s2">थे</span> <span class="s2">अनगिन</span> <span class="s2">सदियों</span> <span class="s2">से</span>, <span class="s2">उनका</span> <span class="s2">धीरज</span> <span class="s2">अब</span> &lt;strong&gt;<span class="s2">डोल</span> <span class="s2">गया</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">उस</span> <span class="s2">महा</span>-<span class="s2">वेग</span> <span class="s2">के</span> <span class="s2">धक्के</span> <span class="s2">से</span>, <span class="s2">पत्थर</span> <span class="s2">भी</span> <span class="s2">पानी</span> &lt;strong&gt;<span class="s2">बोल</span> <span class="s2">गया</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">साँसों</span> <span class="s2">की</span> <span class="s2">गर्मी</span> <span class="s2">छूते</span> <span class="s2">ही</span>, <span class="s2">पाषाण</span> <span class="s2">मोम</span>-<span class="s2">सा</span> &lt;strong&gt;<span class="s2">पिघल</span> <span class="s2">गया</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">तन</span> <span class="s2">गई</span> <span class="s2">भृकुटी</span> <span class="s2">तो</span> <span class="s2">अंबर</span>, <span class="s2">मानो</span> <span class="s2">भय</span> <span class="s2">से</span> <span class="s2">ही</span> &lt;strong&gt;<span class="s2">दहल</span> <span class="s2">गया</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">कसी</span> <span class="s2">कमर</span> <span class="s2">जब</span> <span class="s2">गगन</span> <span class="s2">नापने</span>, <span class="s2">वीर</span> <span class="s2">बाँकुरा</span> &lt;strong&gt;<span class="s2">डोल</span> <span class="s2">उठा</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">रोम</span>-<span class="s2">रोम</span> <span class="s2">में</span> <span class="s2">राम</span> <span class="s2">जगे</span>, <span class="s2">मानो</span> <span class="s2">ब्रह्मांड</span> <span class="s2">ही</span> &lt;strong&gt;<span class="s2">बोल</span> <span class="s2">उठा</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="maha-mantra"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">तभी</span> <span class="s2">गर्जे</span> "<span class="s2">जय</span> <span class="s2">रघुवीरा</span>!"&lt;br&gt;— <span class="s2">नभ</span> <span class="s2">का</span> <span class="s2">सीना</span> <span class="s2">फट</span> <span class="s2">गया</span>!&lt;br&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सागर<span class="s1"> </span>का<span class="s1"> </span>वह<span class="s1"> </span>पागल<span class="s1"> </span>शोर<span class="s1">,&lt;br&gt;</span>उस<span class="s1"> </span>गूँज<span class="s1"> </span>में<span class="s1"> </span>ही<span class="s1"> </span>सिमट<span class="s1"> </span>गया<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">आँखों</span> <span class="s2">में</span> &lt;strong&gt;<span class="s2">बिजली</span>&lt;/strong&gt; <span class="s2">कड़की</span>, <span class="s2">भाल</span> <span class="s2">पर</span> &lt;strong&gt;<span class="s2">तेज</span> <span class="s2">अपार</span>&lt;/strong&gt; <span class="s2">हुआ</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">हर</span> <span class="s2">साँस</span> <span class="s2">बनी</span> &lt;strong&gt;<span class="s2">हुंकार</span>&lt;/strong&gt;, <span class="s2">देह</span> <span class="s2">वह</span> &lt;strong&gt;<span class="s2">वज्राकार</span>&lt;/strong&gt; <span class="s2">हुआ</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- FIX: removed invalid border-gold/50 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal border border-yellow-400/50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text font-bold text-yellow-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">क्षण</span>-<span class="s2">भर</span> <span class="s2">को</span> <span class="s2">मूंदे</span> <span class="s2">नयन</span>, &lt;strong&gt;<span class="s2">लक्ष्य</span> <span class="s2">को</span> <span class="s2">मन</span> <span class="s2">में</span> <span class="s2">साध</span> <span class="s2">लिया</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">गिरि</span>-<span class="s2">शिखर</span> <span class="s2">रौंद</span> <span class="s2">कर</span> <span class="s2">चला</span>, &lt;strong&gt;<span class="s2">गगन</span> <span class="s2">का</span> <span class="s2">रस्ता</span> <span class="s2">बांध</span> <span class="s2">लिया</span>!&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">मुख</span> <span class="s2">में</span> <span class="s2">धर</span> '<span class="s2">राम</span>-м<span class="s2">ुद्रिका</span>', <span class="s2">जब</span> <span class="s2">लक्ष्य</span>-<span class="s2">गगन</span> <span class="s2">को</span> &lt;strong&gt;'<span class="s2">नाप</span>' <span class="s2">लिया</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">कंपित</span> <span class="s2">ब्रह्मांड</span> <span class="s2">ने</span> <span class="s2">उस</span> <span class="s2">क्षण</span>, <span class="s2">रुद्र</span>-<span class="s2">तेज</span> <span class="s2">को</span> &lt;strong&gt;'<span class="s2">भांप</span>' <span class="s2">लिया</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जिह्वा</span> <span class="s2">पर</span> <span class="s2">वह</span> <span class="s2">कंचन</span>-<span class="s2">वलय</span>, <span class="s2">ज्यों</span> &lt;strong&gt;'<span class="s2">महाशक्ति</span>' <span class="s2">का</span> <span class="s2">पहरा</span> <span class="s2">था</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>मुख<span class="s1"> </span>में<span class="s1"> </span>मुद्रिका<span class="s1">, </span>हृदय<span class="s1"> </span>में<span class="s1">, </span>प्रण<span class="s1"> </span>सिन्धु<span class="s1"> </span>से<span class="s1"> </span>भी<span class="s1"> &lt;strong&gt;</span>गहरा<span class="s1"> </span>था<span class="s1">&lt;/strong&gt;!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"<span class="s2">हे</span> <span class="s2">नाथ</span>! <span class="s2">समर्पित</span> <span class="s2">तुमको</span> <span class="s2">ही</span>!"&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">कह</span>, <span class="s2">निज</span> '<span class="s2">देह</span>-<span class="s2">बाण</span>' <span class="s2">को</span> <span class="s2">साध</span> <span class="s2">लिया</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वह</span> <span class="s2">नहीं</span> <span class="s2">छलाँग</span>—<span class="s2">समय</span> <span class="s2">ने</span> <span class="s2">भी</span>,&lt;br&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>'</span>प्रलय<span class="s1">-</span>वेग<span class="s1">' </span>को<span class="s1"> </span>बांध<span class="s1"> </span>लिया<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जिस</span> <span class="s2">क्षण</span> <span class="s2">छोड़े</span> <span class="s2">चरण</span> <span class="s2">अवनि</span>, <span class="s2">ब्रह्मांड</span> <span class="s2">कांप</span> <span class="s2">कर</span> &lt;strong&gt;<span class="s2">डोल</span> <span class="s2">गया</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">दबाव</span> <span class="s2">पड़ा</span> <span class="s2">जो</span> <span class="s2">शिखरों</span> <span class="s2">पर</span>, <span class="s2">पाताल</span>-<span class="s2">गर्त</span> <span class="s2">मुंह</span> &lt;strong&gt;<span class="s2">खोल</span> <span class="s2">गया</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">चरण</span> <span class="s2">तजते</span> <span class="s2">ही</span> <span class="s2">धरा</span>, <span class="s2">पर्वत</span> <span class="s2">तो</span> <span class="s2">धरती</span> <span class="s2">में</span> &lt;strong&gt;<span class="s2">धँस</span> <span class="s2">गया</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">सिन्धु</span>-<span class="s2">वक्ष</span> <span class="s2">विदीर्ण</span> <span class="s2">कर</span>, <span class="s2">पथ</span> <span class="s2">व्योम</span> <span class="s2">तक</span> <span class="s2">सीधा</span> &lt;strong&gt;<span class="s2">तन</span> <span class="s2">गया</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">भेद</span> <span class="s2">नभ</span> <span class="s2">के</span> <span class="s2">द्वार</span> <span class="s2">सारे</span>, <span class="s2">मेघ</span>-<span class="s2">दल</span> <span class="s2">को</span> &lt;strong&gt;<span class="s2">रौंदकर</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">चला</span> '<span class="s2">बजरंगी</span>' <span class="s2">अकेला</span>, <span class="s2">शून्य</span> <span class="s2">को</span> <span class="s2">भी</span> &lt;strong&gt;<span class="s2">फाड़कर</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">देव</span>, <span class="s2">यक्ष</span>, <span class="s2">गंधर्व</span> <span class="s2">गगन</span> <span class="s2">में</span>, <span class="s2">विमान</span> <span class="s2">रोके</span> &lt;strong&gt;<span class="s2">झुक</span> <span class="s2">पड़े</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">देख</span> <span class="s2">अतुल</span> <span class="s2">बल</span>-<span class="s2">पौरुष</span> <span class="s2">को</span>, <span class="s2">पल</span> <span class="s2">भर</span> <span class="s2">को</span> <span class="s2">काल</span> &lt;strong&gt;<span class="s2">ठिठक</span> <span class="s2">खड़े</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal highlight-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text font-bold text-2xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">नीचे</span> <span class="s2">गर्जन</span> <span class="s2">करता</span> <span class="s2">सागर</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">ऊपर</span> <span class="s2">नभ</span> <span class="s2">का</span> &lt;strong&gt;<span class="s2">वितान</span>&lt;/strong&gt; <span class="s2">है</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">शून्य</span> <span class="s2">चीरता</span> <span class="s2">जो</span> <span class="s2">जाता</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">वह</span> '<span class="s2">संकटमोचन</span>' &lt;strong&gt;<span class="s2">हनुमान</span>&lt;/strong&gt; <span class="s2">है</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- <span class="s2">खंड</span> <span class="s2">८</span> --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="mb-32"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="khand-header reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="khand-number"&gt;<span class="s2">०८</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-4xl md:text-5xl text-green-100 heading-font relative z-10"&gt;<span class="s2">उपसंहार</span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="text-green-400 italic mt-2 tracking-wider uppercase text-sm"&gt;<span class="s2">विजय</span> <span class="s2">का</span> <span class="s2">शंखनाद</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>वह<span class="s1"> </span>छलाँग<span class="s1"> </span>नहिं<span class="s1"> </span>कथा<span class="s1"> </span>मात्र<span class="s1">, </span>वह<span class="s1"> </span>विजय<span class="s1">-'</span>अमर<span class="s1"> </span>प्रमाण<span class="s1">' </span>है<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>युग<span class="s1">-</span>युगान्तर<span class="s1"> </span>तक<span class="s1"> </span>गूँज<span class="s1"> </span>रहा<span class="s1"> </span>जो<span class="s1">, </span>उस<span class="s1"> '</span>चेतना<span class="s1">' </span>का<span class="s1"> </span>गान<span class="s1"> </span>है<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>सुर<span class="s1">-</span>काज<span class="s1"> </span>सब<span class="s1"> </span>जिसने<span class="s1"> </span>साधे<span class="s1">, </span>यह<span class="s1"> </span>सत्य<span class="s1"> </span>त्रिभुवन<span class="s1"> </span>जानता<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>है<span class="s1"> </span>कौन<span class="s1">-</span>सा<span class="s1"> </span>संकट<span class="s1"> </span>जगत<span class="s1"> </span>में<span class="s1">, </span>जो<span class="s1"> </span>हनुमत<span class="s1"> </span>नहीं<span class="s1"> </span>पहचानता<span class="s1">?"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">घोर</span> <span class="s2">कलियुग</span> <span class="s2">के</span> <span class="s2">तिमिर</span> <span class="s2">में</span>, <span class="s2">यह</span> <span class="s2">दीप</span> &lt;strong&gt;<span class="s2">निशदिन</span>&lt;/strong&gt; <span class="s2">जलता</span> <span class="s2">रहे</span>,&lt;br&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>तव<span class="s1"> </span>नाम<span class="s1"> </span>की<span class="s1"> </span>हुंकार<span class="s1"> </span>से<span class="s1">, </span>हर<span class="s1"> '</span>विघ्न<span class="s1">-</span>पर्वत<span class="s1">' </span>ढलता<span class="s1"> </span>रहे<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जब</span>-<span class="s2">जब</span> <span class="s2">मनुज</span> <span class="s2">का</span> <span class="s2">मन</span> <span class="s2">डरे</span>, <span class="s2">लक्ष्य</span> <span class="s2">दुर्गम</span>-<span class="s2">सा</span> &lt;strong&gt;<span class="s2">लगे</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">घनघोर</span> <span class="s2">तम</span> <span class="s2">के</span> <span class="s2">बीच</span> <span class="s2">जब</span>, &lt;strong&gt;<span class="s2">आशा</span> <span class="s2">न</span> <span class="s2">कोई</span> <span class="s2">जगे</span>&lt;/strong&gt;—</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal border-green-500/50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>तब<span class="s1"> </span>चीर<span class="s1"> </span>कर<span class="s1"> '</span>तम<span class="s1">-</span>जाल<span class="s1">' </span>सारा<span class="s1">, </span>राम<span class="s1"> </span>का<span class="s1"> </span>तुम<span class="s1"> </span>नाम<span class="s1"> </span>लो<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>सुप्त<span class="s1"> </span>अपने<span class="s1"> </span>हनुमान<span class="s1"> </span>को<span class="s1">, </span>तुम<span class="s1"> </span>स्वयं<span class="s1"> </span>ही<span class="s1"> </span>पहचान<span class="s1"> </span>लो<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal !bg-green-900/10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="sankalp-sutra text-green-400"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>जो<span class="s1"> </span>थक<span class="s1"> </span>कर<span class="s1"> </span>बैठा<span class="s1"> </span>है<span class="s1"> </span>पथ<span class="s1"> </span>पर<span class="s1">, </span>उठ<span class="s1"> </span>कर<span class="s1"> </span>यह<span class="s1"> </span>स्मरण<span class="s1"> </span>करे<span class="s1">,&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"'</span>मैं<span class="s1"> </span>राम<span class="s1"> </span>का<span class="s1"> </span>हूँ<span class="s1">, </span>राम<span class="s1"> </span>मेरे<span class="s1">,'" </span>यही<span class="s1"> </span>मंत्र<span class="s1"> </span>भय<span class="s1">-</span>विघ्न<span class="s1"> </span>हरे<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal italic"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="vajra-dialogue text-green-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"<span class="s2">संकट</span> <span class="s2">के</span> <span class="s2">पर्वत</span> <span class="s2">चूर</span> <span class="s2">हुए</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">मिटा</span> <span class="s2">सकल</span> <span class="s2">संताप</span>!&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जिस</span> <span class="s2">क्षण</span> <span class="s2">हृदय</span> <span class="s2">की</span> <span class="s2">धड़कन</span> <span class="s2">में</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">गूँजा</span> <span class="s2">हनुमत</span>-<span class="s2">जाप</span>!"</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>विस्मृति<span class="s1"> </span>का<span class="s1"> </span>आवरण<span class="s1"> </span>फाड़<span class="s1"> </span>फेंक<span class="s1">! </span>भय<span class="s1"> </span>का<span class="s1"> </span>वह<span class="s1"> </span>बंधन<span class="s1"> </span>तोड़<span class="s1"> </span>तू<span class="s1">!&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>संसार<span class="s1">-</span>सिन्धु<span class="s1"> </span>की<span class="s1"> </span>बिसात<span class="s1"> </span>ही<span class="s1"> </span>क्या<span class="s1">? </span>उठ<span class="s1">, </span>अंबर<span class="s1"> </span>को<span class="s1"> </span>झकझोर<span class="s1"> </span>तू<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">हनुमान</span> <span class="s2">न</span> <span class="s2">कोई</span> <span class="s2">अन्य</span>, <span class="s2">वे</span> <span class="s2">तो</span> &lt;strong&gt;<span class="s2">तेरे</span> <span class="s2">पौरुष</span> <span class="s2">का</span> <span class="s2">नाम</span> <span class="s2">है</span>&lt;/strong&gt;,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जिस</span> <span class="s2">क्षण</span> <span class="s2">तूने</span> <span class="s2">संकल्प</span> <span class="s2">लिया</span>, <span class="s2">तू</span> <span class="s2">स्वयं</span> &lt;strong&gt;'<span class="s2">विजय</span>-<span class="s2">ललाम</span>' <span class="s2">है</span>&lt;/strong&gt;!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal border-green-500/30"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="maha-mantra"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>"</span>दीन<span class="s1"> </span>नहीं<span class="s1">, </span>मैं<span class="s1"> </span>हीन<span class="s1"> </span>नहीं<span class="s1">,&lt;br&gt;</span>मैं<span class="s1"> </span>राम<span class="s1">-</span>तेज<span class="s1"> </span>अंगारा<span class="s1"> </span>हूँ<span class="s1">,&lt;br&gt;</span>मैं<span class="s1"> </span>स्वयं<span class="s1"> </span>शक्ति<span class="s1">, </span>मैं<span class="s1"> </span>स्वयं<span class="s1"> </span>जीत<span class="s1">,&lt;br&gt;</span>जग<span class="s1"> </span>का<span class="s1"> </span>उजियारा<span class="s1"> </span>हूँ<span class="s1">!"</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">यह</span> <span class="s2">मंत्र</span> <span class="s2">साध</span>, <span class="s2">बढ़</span> <span class="s2">चल</span> <span class="s2">आगे</span>, <span class="s2">नभ</span> <span class="s2">भी</span> &lt;strong&gt;<span class="s2">नत</span>-<span class="s2">मस्तक</span> <span class="s2">आज</span>&lt;/strong&gt; <span class="s2">है</span>!&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">तेरे</span> <span class="s2">पौरुष</span> <span class="s2">के</span> <span class="s2">हाथों</span> <span class="s2">में</span>, <span class="s2">अब</span> &lt;strong&gt;<span class="s2">विजय</span>-<span class="s2">श्री</span> <span class="s2">का</span> <span class="s2">ताज</span>&lt;/strong&gt; <span class="s2">है</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="stanza-text mt-4 font-bold text-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">जब</span> <span class="s2">तक</span> <span class="s2">गगन</span>, <span class="s2">जब</span> <span class="s2">तक</span> <span class="s2">पवन</span>, <span class="s2">जब</span> <span class="s2">तक</span> <span class="s2">धरा</span> <span class="s2">पर</span> &lt;strong&gt;<span class="s2">प्राण</span>&lt;/strong&gt; <span class="s2">है</span>,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span><span class="s2">हर</span> <span class="s2">भक्त</span> <span class="s2">के</span> <span class="s2">हृदय</span> <span class="s2">में</span>, <span class="s2">बस</span> <span class="s2">एक</span> <span class="s2">ही</span> &lt;strong&gt;'<span class="s2">हनुमान</span>'&lt;/strong&gt; <span class="s2">है</span>!</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="stanza-card reveal !border-orange-500 !bg-gradient-to-r from-orange-900/20 to-red-900/20"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="maha-mantra text-white"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span></span>यह<span class="s1"> </span>काव्य<span class="s1"> </span>नहीं<span class="s1">, </span>यह<span class="s1"> </span>तो<span class="s1"> </span>केवल<span class="s1">,&lt;br&gt;</span>शक्ती<span class="s1"> </span>का<span class="s1"><span class="Apple-converted-space">  </span>'</span>दिव्य<span class="s1">-</span>उन्मेष<span class="s1">' </span>है<span class="s1">,&lt;br&gt;</span>जय<span class="s1"> </span>श्रीराम<span class="s1">! </span>जय<span class="s1"> </span>हनुमान<span class="s1">!&lt;br&gt;</span>यही<span class="s1"> </span>अंतिम<span class="s1"> </span>सन्देश<span class="s1"> </span>है<span class="s1">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/main&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Chat Widget Button --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button id="toggleChat" class="ai-fab text-white rounded-full p-4 flex items-center justify-center group w-14 h-14 hover:w-auto overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="text-2xl"&gt;<span class="s3">✨</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;span class="hidden group-hover:inline-block ml-2 font-bold whitespace-nowrap heading-font text-sm"&gt;<span class="s2">काव्य</span>-<span class="s2">सारथी</span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/button&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Music Control --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;button id="toggleMusic" class="music-fab group" title="<span class="s2">संगीत</span> <span class="s2">चलाएं</span>/<span class="s2">रोकें</span>"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-orange-600 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span><span class="s2">संगीत</span> (On/Off)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;svg id="musicIconOff" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;path d="M9 18V5l12-2v13"&gt;&lt;/path&gt;&lt;circle cx="6" cy="18" r="3"&gt;&lt;/circle&gt;&lt;circle cx="18" cy="16" r="3"&gt;&lt;/circle&gt;&lt;line x1="2" y1="2" x2="22" y2="22"&gt;&lt;/line&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;svg id="musicIconOn" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;path d="M9 18V5l12-2v13"&gt;&lt;/path&gt;&lt;circle cx="6" cy="18" r="3"&gt;&lt;/circle&gt;&lt;circle cx="18" cy="16" r="3"&gt;&lt;/circle&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;svg id="musicLoading" class="animate-spin hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;path d="M21 12a9 9 0 1 1-6.219-8.56"&gt;&lt;/path&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/button&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Chat Window --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="chatWindow" class="chat-window"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="p-4 border-b border-orange-500/30 bg-black/40 flex justify-between items-center rounded-t-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3 class="text-orange-400 heading-font text-xl"&gt;<span class="s2">काव्य</span>-<span class="s2">सारथी</span> <span class="s3">✨</span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button id="closeChat" class="text-gray-400 hover:text-white"&gt;&amp;times;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="suggestion-chips" id="suggestionChips"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="suggestion-chip"&gt;<span class="s2">हनुमान</span> <span class="s2">जी</span> <span class="s2">का</span> <span class="s2">बल</span> <span class="s2">क्यों</span> <span class="s2">क्षीण</span> <span class="s2">हुआ</span>?&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="suggestion-chip"&gt;<span class="s2">जामवंत</span> <span class="s2">की</span> <span class="s2">भूमिका</span> <span class="s2">क्या</span> <span class="s2">थी</span>?&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="suggestion-chip"&gt;<span class="s2">इस</span> <span class="s2">काव्य</span> <span class="s2">का</span> <span class="s2">भावार्थ</span> <span class="s2">क्या</span> <span class="s2">है</span>?&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="chatMessages" class="chat-messages"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="ai-msg"&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span>जय<span class="s1"> </span>सिया<span class="s1"> </span>राम<span class="s1">! </span>मैं<span class="s1"> </span>आपका<span class="s1"> '</span>काव्य<span class="s1">-</span>सारथी<span class="s1">' </span>हूँ।<span class="s1"> &lt;br&gt;&lt;br&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span>इस<span class="s1"> </span>महाकाव्य<span class="s1"> </span>का<span class="s1"> </span>कोई<span class="s1"> </span>भी<span class="s1"> </span>गूढ़<span class="s1"> </span>अर्थ<span class="s1">, </span>पात्रों<span class="s1"> </span>का<span class="s1"> </span>भाव<span class="s1"> </span>या<span class="s1"> </span>कठिन<span class="s1"> </span>शब्दों<span class="s1"> </span>की<span class="s1"> </span>व्याख्या<span class="s1"> </span>जानने<span class="s1"> </span>के<span class="s1"> </span>लिए<span class="s1"> </span>मुझसे<span class="s1"> </span>पूछें।</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="p-4 border-t border-orange-500/30 bg-black/40 rounded-b-xl"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="flex gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="text" id="userInput" placeholder="<span class="s2">अपना</span> <span class="s2">प्रश्न</span> <span class="s2">यहाँ</span> <span class="s2">लिखें</span>..." class="flex-1 bg-white/10 border border-orange-500/30 rounded-lg px-4 py-2 text-white placeholder-gray-400 focus:outline-none focus:border-orange-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button id="sendMessage" class="bg-orange-600 hover:bg-orange-700 text-white p-2 rounded-lg transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;line x1="22" y1="2" x2="11" y2="13"&gt;&lt;/line&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;polygon points="22 2 15 22 11 13 2 9 22 2"&gt;&lt;/polygon&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer class="text-center py-12 text-gray-500 text-sm border-t border-orange-900/30 bg-[#0a0806]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="mb-4 text-orange-200/80 heading-font text-xl"&gt;<span class="s2">कवि</span>: <span class="s2">डॉ</span>. <span class="s2">परमानन्द</span> <span class="s2">शर्मा</span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="mb-2 text-orange-400/60 shloka-font text-lg"&gt;<span class="s2">॥</span> <span class="s2">श्री</span> <span class="s2">हनुमते</span> <span class="s2">नमः</span> <span class="s2">॥</span>&lt;/p&gt;</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">    </span>&lt;p&gt;</span>रघुवीर<span class="s1"> </span>के<span class="s1"> </span>चरणों<span class="s1"> </span>में<span class="s1"> </span>समर्पित<span class="s1">&lt;/p&gt;</span></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Ember Animation</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const canvas = document.getElementById('embers-canvas');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const ctx = canvas.getContext('2d');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let width, height;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let embers = [];</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function resize() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width = canvas.width = window.innerWidth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height = canvas.height = window.innerHeight;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.addEventListener('resize', resize);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>resize();</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>class Ember {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>constructor() { this.reset(); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>reset() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.x = Math.random() * width;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.y = height + Math.random() * 100;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.size = Math.random() * 2 + 0.5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.speed = Math.random() * 1 + 0.5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.opacity = Math.random() * 0.5 + 0.1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.color = `rgba(255, ${Math.floor(Math.random() * 100 + 50)}, 0, ${this.opacity})`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>update() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.y -= this.speed;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.x += Math.sin(this.y * 0.01) * 0.5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (this.y &lt; -10) this.reset();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>draw() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.fillStyle = this.color;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.fill();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>for (let i = 0; i &lt; 100; i++) embers.push(new Ember());</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function animateEmbers() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.clearRect(0, 0, width, height);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>embers.forEach(ember =&gt; { ember.update(); ember.draw(); });</p>
+<p class="p1"><span class="Apple-converted-space">      </span>requestAnimationFrame(animateEmbers);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>animateEmbers();</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Scroll Reveal</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.addEventListener('DOMContentLoaded', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const observer = new IntersectionObserver((entries) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>entries.forEach(entry =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (entry.isIntersecting) entry.target.classList.add('active');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, observerOptions);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll('.reveal').forEach(el =&gt; observer.observe(el));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Progress Bar</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.onscroll = function() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let winScroll = document.body.scrollTop || document.documentElement.scrollTop;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let scrolled = (winScroll / height) * 100;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("progressBar").style.width = scrolled + "%";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Music Logic</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const musicBtn = document.getElementById('toggleMusic');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const audio = document.getElementById('bgMusic');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const iconOff = document.getElementById('musicIconOff');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const iconOn = document.getElementById('musicIconOn');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const iconLoading = document.getElementById('musicLoading');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let isPlaying = false;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>audio.volume = 0.4;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>musicBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (isPlaying) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>audio.pause();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>musicBtn.classList.remove('playing');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>iconOn.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>iconOff.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>iconLoading.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>isPlaying = false;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>iconOff.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>iconLoading.classList.remove('hidden');</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>audio.play().then(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>musicBtn.classList.add('playing');</p>
+<p class="p1"><span class="Apple-converted-space">          </span>iconLoading.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">          </span>iconOn.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">          </span>isPlaying = true;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}).catch(e =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>console.error("Music play error:", e);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>iconLoading.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">          </span>iconOff.classList.remove('hidden');</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>alert("</span>संगीत<span class="s1"> </span>लोड<span class="s1"> </span>हो<span class="s1"> </span>रहा<span class="s1"> </span>है<span class="s1">, </span>कृपया<span class="s1"> </span>कुछ<span class="s1"> </span>क्षण<span class="s1"> </span>प्रतीक्षा<span class="s1"> </span>करें<span class="s1"> </span>और<span class="s1"> </span>पुनः<span class="s1"> </span>प्रयास<span class="s1"> </span>करें।<span class="s1">\n(</span>ब्राउज़र<span class="s1"> </span>सुरक्षा<span class="s1"> </span>के<span class="s1"> </span>कारण<span class="s1"> </span>ऑटो<span class="s1">-</span>प्ले<span class="s1"> </span>बंद<span class="s1"> </span>है<span class="s1">)");</span></p>
+<p class="p1"><span class="Apple-converted-space">          </span>isPlaying = false;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Chat Widget Logic</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const toggleBtn = document.getElementById('toggleChat');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const closeBtn = document.getElementById('closeChat');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const chatWindow = document.getElementById('chatWindow');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const userInput = document.getElementById('userInput');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sendBtn = document.getElementById('sendMessage');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const messagesContainer = document.getElementById('chatMessages');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const suggestionChips = document.querySelectorAll('.suggestion-chip');</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>toggleBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>chatWindow.classList.toggle('is-open');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (chatWindow.classList.contains('is-open')) userInput.focus();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>closeBtn.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>chatWindow.classList.remove('is-open');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>suggestionChips.forEach(chip =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>chip.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>userInput.value = chip.innerText;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>handleSendMessage();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>async function handleSendMessage() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const text = userInput.value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!text) return;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>addMessage(text, 'user');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>userInput.value = '';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const loadingId = addLoading();</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const poemText = document.getElementById('poem-content').innerText;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const apiKey = ""; // TODO: Put your key here (client-side key is not recommended for production)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`, {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>method: 'POST',</p>
+<p class="p1"><span class="Apple-converted-space">          </span>headers: { 'Content-Type': 'application/json' },</p>
+<p class="p1"><span class="Apple-converted-space">          </span>body: JSON.stringify({</p>
+<p class="p1"><span class="Apple-converted-space">            </span>contents: [{</p>
+<p class="p1"><span class="Apple-converted-space">              </span>parts: [{</p>
+<p class="p1"><span class="Apple-converted-space">                </span>text: `Context: You are "Kavya-Sarathi", an expert on Hindi literature and the Ramayana. The user is reading a Hindi poem "Mahavira Shakti Jagran".</p>
+<p class="p3"><br></p>
+<p class="p1">Poem Text:</p>
+<p class="p1">${poemText}</p>
+<p class="p3"><br></p>
+<p class="p1">User Question: ${text}</p>
+<p class="p3"><br></p>
+<p class="p1">Instructions:</p>
+<p class="p1">1. Answer in pure, poetic Hindi (Veer/Bhakti Ras style).</p>
+<p class="p1">2. Be concise but deep.</p>
+<p class="p1">3. If the user asks for meaning, explain the spiritual and emotional context.</p>
+<p class="p1">4. If the user asks about a character, describe their role in this specific poem.</p>
+<p class="p1">5. Always end with a short encouraging blessing like "<span class="s2">जय</span> <span class="s2">श्री</span> <span class="s2">राम</span>" or "<span class="s2">विजय</span> <span class="s2">भव</span>".`</p>
+<p class="p1"><span class="Apple-converted-space">              </span>}]</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}]</p>
+<p class="p1"><span class="Apple-converted-space">          </span>})</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const data = await response.json();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const loadingEl = document.getElementById(loadingId);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (loadingEl) loadingEl.remove();</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (data.error) {</p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">          </span>addMessage("</span>क्षमा<span class="s1"> </span>करें<span class="s1">, </span>अभी<span class="s1"> </span>मैं<span class="s1"> </span>संपर्क<span class="s1"> </span>स्थापित<span class="s1"> </span>नहीं<span class="s1"> </span>कर<span class="s1"> </span>पा<span class="s1"> </span>रहा<span class="s1"> </span>हूँ।<span class="s1">", 'ai');</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const aiResponse = data?.candidates?.[0]?.content?.parts?.[0]?.text || "<span class="s2">क्षमा</span> <span class="s2">करें</span>, <span class="s2">उत्तर</span> <span class="s2">प्राप्त</span> <span class="s2">नहीं</span> <span class="s2">हुआ।</span>";</p>
+<p class="p1"><span class="Apple-converted-space">          </span>addMessage(aiResponse, 'ai');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} catch (error) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const loadingEl = document.getElementById(loadingId);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (loadingEl) loadingEl.remove();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>addMessage("<span class="s2">क्षमा</span> <span class="s2">करें</span>, <span class="s2">कोई</span> <span class="s2">तकनीकी</span> <span class="s2">त्रुटि</span> <span class="s2">हुई</span> <span class="s2">है।</span>", 'ai');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>sendBtn.addEventListener('click', handleSendMessage);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>userInput.addEventListener('keypress', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (e.key === 'Enter') handleSendMessage();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function addMessage(text, sender) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const div = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>div.className = sender === 'user' ? 'user-msg' : 'ai-msg';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (sender === 'ai') div.innerHTML = marked.parse(text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>else div.textContent = text;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>messagesContainer.appendChild(div);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>messagesContainer.scrollTop = messagesContainer.scrollHeight;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function addLoading() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const id = 'loading-' + Date.now();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const div = document.createElement('div');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>div.id = id;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>div.className = 'ai-msg loading-dots';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>div.textContent = '...';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>messagesContainer.appendChild(div);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>messagesContainer.scrollTop = messagesContainer.scrollHeight;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return id;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
